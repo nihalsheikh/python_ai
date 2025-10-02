@@ -5,16 +5,19 @@
 - [x] Hitesh Choudhary
 - [x] Piyush Garg
 
-
 _<p> Adding daily learnings here <p>_
 
 ## Index
 
-
-| Topic | Path |
-| ----- | ---- |
-| - | - |
+| No. | Title                       | Topic        | Path                                  |
+| --- | --------------------------- | ------------ | ------------------------------------- |
+| 00  | [Install](#00-installation) | INSTALLATION | [00_installation](./00_installation/) |
 
 <br>
 
 ## Topics Covered
+
+### 00 INSTALLATION
+
+- [x] Install Guide
+- [x] Make a test program and execute it
