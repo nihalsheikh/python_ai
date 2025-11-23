@@ -2,8 +2,8 @@
 
 ## Instructors
 
-- [x] Hitesh Choudhary
-- [x] Piyush Garg
+-   [x] Hitesh Choudhary
+-   [x] Piyush Garg
 
 _<p> Adding daily learnings here <p>_
 
@@ -19,5 +19,21 @@ _<p> Adding daily learnings here <p>_
 
 ### 00 INSTALLATION
 
-- [x] Install Guide
-- [x] Make a test program and execute it
+-   [x] Install Guide
+-   [x] Make a test program and execute it
+
+### 01 Virtual Environment
+
+-   [x] create python virtual environment
+-   [x] .venv folder
+-   [x] activating virtual env
+
+### 02 Conditionals
+
+-   [x] if
+-   [x] elif
+-   [x] else
+-   [x] Ternary Operator
+-   [x] match case
+
+### 03 Loops
